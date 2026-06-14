@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel - Bahawalpur City Guide</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+<header class="admin-header">
+    <h1>Bahawalpur City Guide - Admin Panel</h1>
+    <a href="index.html" class="home-btn">Back to Website</a>
+</header>
+
+<section class="dashboard">
+
+    <div class="card">
+        <h2>Total Places</h2>
+        <p id="places-count">0</p>
+    </div>
+
+    <div class="card">
+        <h2>Total Restaurants</h2>
+        <p id="restaurants-count">0</p>
+    </div>
+
+    <div class="card">
+        <h2>Messages</h2>
+        <p id="messages-count">0</p>
+    </div>
+
+</section>
+
+<section class="admin-section">
+
+    <div class="form-box">
+        <h2>Add New Place</h2>
+
+        <form id="place-form">
+    <input type="text" id="place-name" placeholder="Place Name" required>
+
+    <input type="text" id="place-location" placeholder="Location" required>
+
+    <input type="text" id="place-image" placeholder="Image URL" required>
+
+    <textarea id="place-description" placeholder="Description" rows="5" required></textarea>
+
+    <button type="submit">Add Place</button>
+</form>
+    </div>
+
+    <div class="form-box">
+        <h2>Add New Restaurant</h2>
+
+        <form id="restaurant-form">
+    <input type="text" id="restaurant-name" placeholder="Restaurant Name" required>
+
+    <input type="text" id="restaurant-location" placeholder="Location" required>
+
+    <input type="text" id="restaurant-image" placeholder="Image URL" required>
+
+    <textarea id="restaurant-description" placeholder="Description" rows="5" required></textarea>
+
+    <button type="submit">Add Restaurant</button>
+</form>
+    </div>
+
+</section>
+<section class="manage-section">
+
+    <div class="manage-box">
+        <h2>Manage Places</h2>
+        <div id="places-list"></div>
+        
+    </div>
+
+    <div class="manage-box">
+        <h2>Manage Restaurants</h2>
+        <div id="restaurants-list"></div>
+        
+    </div>
+
+</section>
+
+
+
+<section class="messages-section">
+
+    <h2>Contact Messages</h2>
+
+    <div id="messages-list"></div>
+
+</section>
+<script src="admin.js"></script>
+
+</body>
+</html> 

@@ -1,0 +1,212 @@
+body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+}
+
+/* Header */
+
+.admin-header{
+    background-color: #663300;
+    color: white;
+    padding: 25px;
+    text-align: center;
+    position: relative;
+}
+
+.home-btn{
+    position: absolute;
+    right: 20px;
+    top: 25px;
+    background: white;
+    color: #663300;
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.home-btn:hover{
+    background: #eaeaea;
+}
+
+/* Dashboard Cards */
+
+.dashboard{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 40px;
+}
+
+.card{
+    background: white;
+    width: 250px;
+    padding: 25px;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+
+.card h2{
+    color: #663300;
+}
+
+.card p{
+    font-size: 35px;
+    font-weight: bold;
+}
+
+/* Forms */
+
+.admin-section{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 20px;
+}
+
+.form-box{
+    background: white;
+    width: 500px;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+
+.form-box h2{
+    text-align: center;
+    color: #663300;
+}
+
+.form-box form{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form-box input,
+.form-box textarea{
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+.form-box button{
+    background-color: #663300;
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.form-box button:hover{
+    background-color: #8B4513;
+}
+
+/* Messages */
+
+.messages-section{
+    padding: 40px;
+}
+
+.messages-section h2{
+    text-align: center;
+    color: #663300;
+    margin-bottom: 30px;
+}
+
+.message-card{
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-left: 6px solid #663300;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.message-card h3{
+    margin-top: 0;
+    color: #663300;
+}
+
+.message-card p{
+    margin: 8px 0;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    .dashboard{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .admin-section{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .form-box{
+        width: 90%;
+    }
+
+    .home-btn{
+        position: static;
+        display: inline-block;
+        margin-top: 15px;
+    }
+}
+button {
+    padding: 6px 12px;
+    margin: 2px;
+    cursor: pointer;
+}
+
+button:first-child {
+    background: green;
+    color: white;
+}
+
+button:last-child {
+    background: #663300;
+    color: white;
+}
+.manage-section{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    padding: 40px;
+    flex-wrap: wrap;
+}
+
+.manage-box{
+    width: 450px;
+}
+
+.manage-box h2{
+    text-align: center;
+    color: #663300;
+    margin-bottom: 20px;
+}
+
+.item-card{
+    background: white;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.item-card h3{
+    margin-top: 0;
+}
+
+.item-card button{
+    margin-right: 10px;
+}

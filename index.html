@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bahawalpur City Guide</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header>
+
+        <div
+     class="admin-btn">
+    <a href="admin.html">Admin Panel</a>
+</div>
+
+      <h1 class="p">Bahawalpur City Guide</h1>
+      <p class="text">Explore The City of Nawabs</p>
+    </header>
+    <nav>
+      <a href="#About">About</a>
+      <a href="#Places">Places</a>
+      <a href="#Resturant">Resturant</a>
+      <a href="#Map">Map</a>
+      <a href="#Contact">Contact us</a>
+    </nav>
+    
+    <div class="hero">
+      <img src="./image.jpg" height="800" width="1550" alt="image" />
+      <h2>Welcome to beautiful Bahawalpur</h2>
+    </div>
+    <section class="About" id="About">
+      <h2 class="h2">About Bahawalpur</h2>
+      <p class="p2">
+        Bahawalpur is a historic and culturally rich city located in the
+        southern region of Punjab, Pakistan. Known as the "City of Nawabs," it
+        served as the capital of the former princely state of Bahawalpur before
+        joining Pakistan in 1955. The city is renowned for its royal heritage,
+        magnificent architecture, and vibrant traditions that reflect its
+        glorious past. One of the most remarkable attractions of Bahawalpur is
+        Noor Mahal, a stunning palace built in 1872 that showcases a unique
+        blend of Islamic and European architectural styles. Other notable
+        landmarks include Darbar Mahal, Gulzar Mahal, and the iconic Derawar
+        Fort, which stands proudly in the heart of the Cholistan Desert. These
+        historical sites attract visitors from across the country and offer a
+        glimpse into the grandeur of the Nawabs of Bahawalpur. Bahawalpur is
+        also famous for its natural beauty and cultural significance. The vast
+        Cholistan Desert, with its golden sand dunes and traditional lifestyle,
+        is one of the city's most distinctive features. Every year, the
+        Cholistan Jeep Rally attracts tourists and adventure enthusiasts from
+        all over Pakistan. The city is also home to Lal Suhanra National Park,
+        one of the largest national parks in South Asia, which provides a
+        habitat for diverse wildlife and offers opportunities for recreation and
+        eco-tourism. In addition to its historical and natural attractions,
+        Bahawalpur is an important educational and commercial center.
+        Institutions such as The Islamia University of Bahawalpur contribute to
+        the city's academic development, while local markets and businesses
+        support economic growth. The city is also known for its delicious
+        cuisine, traditional handicrafts, and warm hospitality. Today,
+        Bahawalpur successfully combines its rich heritage with modern
+        development. Its beautiful palaces, historical monuments, cultural
+        festivals, and welcoming atmosphere make it one of Pakistan's most
+        fascinating tourist destinations and a city that proudly preserves its
+        unique identity.
+      </p>
+    </section>
+
+    <section class="places" id="Places">
+    <h2 class="section-heading">Famous Places In Bahawalpur</h2>
+    <input
+        type="text"
+        id="search-place"
+        placeholder="Search Place..."
+    >
+    <div class="card-container" id="places-container"></div>
+</section>
+
+<section class="food" id="Resturant">
+    <h2 class="section-heading">Food in Bahawalpur</h2>
+     <input
+        type="text"
+        id="search-restaurant"
+        placeholder="Search Restaurant..."
+    >
+    <div class="card-container" id="restaurants-container"></div>
+</section>
+
+    <section id="Map">
+    <h2 class="map-heading">Map of Bahawalpur</h2>
+
+    <iframe
+        src="https://maps.google.com/maps?q=Bahawalpur%20City&t=&z=13&ie=UTF8&iwloc=&output=embed"
+        width="100%"
+        height="500"
+        style="border:0;"
+        loading="lazy">
+    </iframe>
+</section>
+
+<section id="Contact">
+    <h2 class="contact-heading">Contact Us</h2>
+    <form class="contact-form">
+        <label>Name</label>
+        <input type="text" placeholder="Enter Your Name" required>
+         <label>Email</label>
+        <input type="email" placeholder="Enter Your Email" required>
+        
+    <select required>
+    <option value="">Select Country</option>
+    <option>Pakistan</option>
+    <option>India</option>
+    <option>China</option>
+    <option>United Arab Emirates</option>
+    <option>Saudi Arabia</option>
+    <option>United Kingdom</option>
+    <option>United States</option>
+    <option>Other</option>
+</select>
+<div class="gender-group">
+    <span>Gender:</span>
+
+    <input type="radio" id="male" name="gender" value="Male" required>
+    <label for="male">Male</label>
+
+    <input type="radio" id="female" name="gender" value="Female" required >
+    <label for="female">Female</label>
+</div>
+        <textarea placeholder="Write Your Message" rows="6" required></textarea>
+        <p id="msg"></p>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<script src="app.js"></script>
+
+  </body>
+</html>
